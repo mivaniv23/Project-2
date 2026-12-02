@@ -10,7 +10,7 @@
 
 ## 1. Project Overview
 
-**Application Name:** [Name]
+**Application Name:** Budget-Expense Management Application
 
 **Project Option:** Database-Enabled
 
